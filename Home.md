@@ -1,4 +1,4 @@
-Hi, welcome to the wiki! Here are a couple of questions frequently asked about the prettier Ruby plugin.
+Below are a couple of questions frequently asked about the prettier Ruby plugin.
 
 ## How does this thing work?
 
